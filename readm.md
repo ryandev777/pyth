@@ -1,3 +1,13 @@
+## Aluno
+- JOÃO RYAN OLIVIERA DO NASCIMENTO
+- 20251111501
+
+
+## Motivo da escolha 
+
+ - Foi um dos projetos mais desafiadores que fiz em sala de aula usando python, não sou acostumado com a liguagem usada, mas consegui misturar a experiência 
+   com Javascript e entregar da malhor forma.
+
 # Sistema de Conta Bancária em Python
 
 Este projeto é uma simulação simples de um sistema bancário executado via terminal. Ele permite ao usuário realizar operações básicas de gerenciamento de conta, como visualizar saldo, depositar, sacar e consultar o extrato das transações.
@@ -42,3 +52,5 @@ def realizar_deposito(saldo_atual, historico):
     else:
         print("Valor inválido.")
     return saldo_atual
+
+
